@@ -1,0 +1,79 @@
+{
+  "models": {
+    "qwen": "Qwen/Qwen3-VL-30B-A3B-Instruct:novita",
+    "EYE": "CohereLabs/aya-vision-32b:cohere"
+  },
+  "statistics": {
+    "total_images": 8,
+    "qwen_accuracy": "87.5%",
+    "EYE_accuracy": "75.0%",
+    "qwen_correct": 7,
+    "EYE_correct": 6
+  },
+  "results": [
+    {
+      "image": "McLaren-livery-reveal-868x580.jpg",
+      "true_class": "formula1",
+      "qwen_answer": "formula1",
+      "qwen_correct": true,
+      "EYE_answer": "formula1",
+      "EYE_correct": true
+    },
+    {
+      "image": "skysports-w15-mercedes-launch_6455130.jpg",
+      "true_class": "formula1",
+      "qwen_answer": "formula1",
+      "qwen_correct": true,
+      "EYE_answer": "formula1",
+      "EYE_correct": true
+    },
+    {
+      "image": "i.webp",
+      "true_class": "formula1",
+      "qwen_answer": "formula1",
+      "qwen_correct": true,
+      "EYE_answer": "formula1",
+      "EYE_correct": true
+    },
+    {
+      "image": "8c944783140cf921ec5bc4e62505a.webp",
+      "true_class": "formula1",
+      "qwen_answer": "formula1",
+      "qwen_correct": true,
+      "EYE_answer": "formula1",
+      "EYE_correct": true
+    },
+    {
+      "image": "9f2b82es-1920.jpg",
+      "true_class": "formula4",
+      "qwen_answer": "formula1",
+      "qwen_correct": false,
+      "EYE_answer": "formula1",
+      "EYE_correct": false
+    },
+    {
+      "image": "0956786.jpg",
+      "true_class": "formula4",
+      "qwen_answer": "formula4",
+      "qwen_correct": true,
+      "EYE_answer": "formula1",
+      "EYE_correct": false
+    },
+    {
+      "image": "i (1).webp",
+      "true_class": "formula4",
+      "qwen_answer": "formula4",
+      "qwen_correct": true,
+      "EYE_answer": "formula4",
+      "EYE_correct": true
+    },
+    {
+      "image": "original.webp",
+      "true_class": "formula4",
+      "qwen_answer": "formula4",
+      "qwen_correct": true,
+      "EYE_answer": "formula4",
+      "EYE_correct": true
+    }
+  ]
+}
